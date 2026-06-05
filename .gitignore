@@ -1,0 +1,107 @@
+# See https://help.github.com/articles/ignoring-files/
+
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+node_modules/
+
+
+# Compiled output
+/dist
+/tmp
+/out-tsc
+/bazel-out
+
+# Angular cache
+/.angular/cache
+
+# Build files
+/build
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# IDEs and Editors
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+/src/environments/environment.ts
+/src/environments/environment.prod.ts
+
+# Testing
+/coverage
+
+# Angular generated files
+.angular
+
+# Package lock files (optional)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Azure
+.publishsettings
+*.pubxml
+*.azurePubxml
+
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# NuGet
+packages/
+*.nupkg
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.docstates
+
+# IIS Express
+iisexpress/
+
+# SQL Server
+*.mdf
+*.ldf
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# DLLs and EXEs
+*.dll
+*.exe
+*.pdb
+
+# Zip files
+*.zip
+*.rar
+*.7z
+
+# Secrets
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+

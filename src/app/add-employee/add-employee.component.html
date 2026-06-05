@@ -1,0 +1,8 @@
+<p>add-employee works!</p>
+<form [formGroup]="addEmployeeForm">
+    <input type ="number" formControlName = "id" >
+    <input type="text" formControlName = "name">
+    <input type="text" formControlName = "position">
+    <button (click)="submit(addEmployeeForm)" > Submit  </button>
+</form>
+
